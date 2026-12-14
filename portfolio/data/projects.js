@@ -1,6 +1,7 @@
 // Project pages. Each entry becomes /projects/<slug>.
 //
-// Hero:     headline (one short claim), sub (one line), stats (joined with middle dots), cta (main button).
+// Hero:     headline (one short claim), sub (one line), stats (joined with middle dots), cta (main button, optional).
+// links:    optional. Without links or install, the Links section is left out.
 // figures:  large-number stat cards. Only figures that appear in the repo, its README or Notion. No guesses.
 // sections: { id, label, title, text (2-3 sentences), figure? }.
 //           figure: { type: 'steps', steps } or { type: 'video' | 'image', src, poster?, alt, caption, ratio? ('w / h') }.
@@ -116,13 +117,12 @@ export const projects = [
   {
     slug: 'g1-teleop',
     name: 'Humanoid teleoperation',
-    context: 'DexterisAI',
+    context: 'Client project',
     summary: 'Unitree G1 teleoperation from VR or a browser, plus an RL pipeline checked on the real robot.',
     tags: ['Unitree G1', 'Meta Quest', 'Reinforcement learning', 'Sim-to-real'],
     headline: 'A humanoid, ready for the stage.',
     sub: 'Teleoperation and a learning pipeline for a Unitree G1, built for a Detroit venture studio.',
     stats: ['Unitree G1', 'VR and browser control', '3 months to the first demo'],
-    cta: { label: 'Visit DexterisAI', href: 'https://dexterisai.com' },
     figures: [{ value: '3', unit: 'months', caption: 'From kickoff to the first production demo.' }],
     sections: [
       {
@@ -159,7 +159,6 @@ export const projects = [
       ['Client', 'A Detroit venture studio'],
       ['Timeline', 'Three months to the first production demo'],
     ],
-    links: [{ label: 'DexterisAI', href: 'https://dexterisai.com' }],
   },
   {
     slug: 'swarmsense',

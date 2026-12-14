@@ -40,7 +40,7 @@ export default function ProjectPage({ slug }) {
     ...(p.figures ? [{ href: '#numbers', label: 'By the numbers' }] : []),
     ...p.sections.map((s) => ({ href: `#${s.id}`, label: s.label })),
     { href: '#specs', label: 'Specs' },
-    { href: '#links', label: p.install ? 'Code and links' : 'Links' },
+    ...(p.links || p.install ? [{ href: '#links', label: p.install ? 'Code and links' : 'Links' }] : []),
   ];
 
   return (
@@ -63,7 +63,7 @@ export default function ProjectPage({ slug }) {
       <a className="skip" href="#main">
         Skip to content
       </a>
-      <Nav title={p.name} titleHref="/projects" back menu={menu} actions={[{ label: p.cta.label, href: p.cta.href, solid: true, hideSm: true }]} />
+      <Nav title={p.name} titleHref="/projects" back menu={menu} actions={p.cta ? [{ label: p.cta.label, href: p.cta.href, solid: true, hideSm: true }] : []} />
 
       <main id="main">
         <section className={`p-hero${p.hero ? '' : ' p-band'}`} id="top">
@@ -82,9 +82,11 @@ export default function ProjectPage({ slug }) {
                 </span>,
               ])}
             </p>
-            <a className="btn" href={p.cta.href}>
-              {p.cta.label} <ArrowUpRight />
-            </a>
+            {p.cta ? (
+              <a className="btn" href={p.cta.href}>
+                {p.cta.label} <ArrowUpRight />
+              </a>
+            ) : null}
           </div>
           {p.hero ? (
             <div className="wrap-mid p-stage">
@@ -138,6 +140,7 @@ export default function ProjectPage({ slug }) {
           </div>
         </section>
 
+        {p.links || p.install ? (
         <section className={`sec${band()}`} id="links" aria-labelledby="links-h">
           <div className="wrap-copy center">
             <p className="label">Links</p>
@@ -145,7 +148,7 @@ export default function ProjectPage({ slug }) {
               Go deeper.
             </h2>
             <div className="links-row">
-              {p.links.map((l, i) => (
+              {(p.links || []).map((l, i) => (
                 <a key={l.href} href={l.href} className={`btn${i ? ' out' : ''}`}>
                   {l.label} <ArrowUpRight />
                 </a>
@@ -154,6 +157,7 @@ export default function ProjectPage({ slug }) {
             {p.install ? <CodeBlock title="Run it" lines={p.install} /> : null}
           </div>
         </section>
+        ) : null}
 
         <section className="sec-sm dark" aria-label="Next project">
           <div className="wrap">

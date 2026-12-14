@@ -24,8 +24,8 @@ export default function Home() {
           </h1>
           <p className="focus">{focus.join(' · ')}</p>
           <p className="lede">
-            I’m Blaine Oania: software research engineer at Ford, robotics grad student at Wayne State, and founder
-            of DexterisAI.
+            I’m Blaine Oania: senior consultant at Inspire 11, with an M.S. in Robotics & AI from Wayne State, where I
+            work with Wayne State Robotics and the CARES Lab.
           </p>
           <div className="actions">
             <Link href="/projects" className="btn">

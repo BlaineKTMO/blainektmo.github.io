@@ -3,7 +3,7 @@ import SEO from '../lib/seo';
 import Layout from '../components/Layout';
 import Contact from '../components/Contact';
 import Steps from '../components/Steps';
-import { hackathons, leadership, now, profile, stack } from '../data/profile';
+import { education, hackathons, leadership, now, profile, stack, talks } from '../data/profile';
 
 export default function About() {
   return (
@@ -11,7 +11,7 @@ export default function About() {
       <SEO
         title="About"
         path="/about"
-        description="Blaine Oania: software research engineer at Ford, robotics graduate student at Wayne State, founder of DexterisAI."
+        description="Blaine Oania: robotics engineer and senior consultant at Inspire 11. M.S. in Robotics & AI and B.S. in Computer Science from Wayne State University."
       />
 
       <section className="hero g-light">
@@ -31,14 +31,11 @@ export default function About() {
             teleoperation.
           </p>
           <div>
+            <p>I’m a senior consultant at Inspire 11.</p>
             <p>
-              By day I’m a software research engineer at Ford, modernizing the software that runs manufacturing. I
-              established Ford’s first dedicated manufacturing software engineering team.
-            </p>
-            <p>
-              I’m also a graduate student in Robotics and Intelligent Control at Wayne State, where I research AI for
-              surgical assistance on the da Vinci robot at the CARES lab, and I run DexterisAI, where we add AI to the
-              robots, arms and cameras teams already own.
+              I have an M.S. in Robotics & AI and a B.S. in Computer Science from Wayne State University. I work with
+              Wayne State Robotics and with the CARES Lab, where I research AI for surgical assistance on the da Vinci
+              robot.
             </p>
             <p>
               If you’re hiring, building something with robots, or want to compare notes,{' '}
@@ -54,23 +51,49 @@ export default function About() {
             <div>
               <p className="label">Experience</p>
               <h2 id="exp-h" className="h2">
-                Three jobs, <b>one thread.</b>
+                Where I <b>work.</b>
               </h2>
             </div>
           </div>
           <div className="now-grid">
             {now.map((n) => (
               <article key={n.org}>
-                <p className="role">{n.role}</p>
+                <p className="role">{n.kicker}</p>
                 <h3>{n.href ? <a href={n.href}>{n.org}</a> : n.org}</h3>
-                <p>{n.text}</p>
+                {n.text ? <p>{n.text}</p> : null}
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="sec" aria-labelledby="lead-h">
+      <section className="sec" aria-labelledby="edu-h">
+        <div className="wrap">
+          <div className="headrow">
+            <div>
+              <p className="label">Education</p>
+              <h2 id="edu-h" className="h2">
+                Wayne State, <b>twice.</b>
+              </h2>
+            </div>
+          </div>
+          <table className="table">
+            <tbody>
+              {education.map((e) => (
+                <tr key={e.degree}>
+                  <td className="t-proj">
+                    <span className="t-name">{e.degree}</span>
+                    <br />
+                    {e.school}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="sec band" aria-labelledby="lead-h">
         <div className="wrap">
           <div className="headrow">
             <div>
@@ -81,6 +104,45 @@ export default function About() {
             </div>
           </div>
           <Steps steps={leadership.map((l) => ({ name: l.role, text: l.org }))} />
+        </div>
+      </section>
+
+      <section className="sec" aria-labelledby="talk-h">
+        <div className="wrap">
+          <div className="headrow">
+            <div>
+              <p className="label">Talks and pitches</p>
+              <h2 id="talk-h" className="h2">
+                On <b>stage.</b>
+              </h2>
+            </div>
+          </div>
+          <table className="table">
+            <thead>
+              <tr>
+                <th scope="col">Year</th>
+                <th scope="col">Event</th>
+                <th scope="col">Role</th>
+              </tr>
+            </thead>
+            <tbody>
+              {talks.map((t) => (
+                <tr key={t.event}>
+                  <td>{t.year}</td>
+                  <td>
+                    <span className="t-name">{t.event}</span>
+                    {t.host ? (
+                      <>
+                        <br />
+                        <span className="hide-sm">{t.host}</span>
+                      </>
+                    ) : null}
+                  </td>
+                  <td>{t.what}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
 

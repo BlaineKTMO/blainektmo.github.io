@@ -7,30 +7,32 @@ export const profile = {
   email: 'blaineoania@gmail.com',
   github: 'https://github.com/BlaineKTMO',
   linkedin: 'https://www.linkedin.com/in/blaine-oania',
-  dexteris: 'https://dexterisai.com',
   site: 'https://blainektmo.github.io',
 };
 
 // One line under the home headline.
 export const focus = ['Perception', 'Autonomy', 'Teleoperation'];
 
+// kicker is the small orange line over each name. text is optional.
 export const now = [
+  { kicker: 'Senior Consultant', org: 'Inspire 11' },
   {
-    org: 'DexterisAI',
-    role: 'Founder',
-    text: 'Applied AI and robotics. We add AI to the robots, arms and cameras teams already own.',
-    href: 'https://dexterisai.com',
+    kicker: 'Wayne State University',
+    org: 'CARES Lab',
+    text: 'Research on AI for surgical assistance with the da Vinci robot.',
   },
-  {
-    org: 'Ford Motor Company',
-    role: 'Software Research Engineer',
-    text: 'Modernizing manufacturing software. Established Ford’s first dedicated manufacturing software engineering team.',
-  },
-  {
-    org: 'Wayne State University',
-    role: 'M.S. Robotics, Research Assistant',
-    text: 'Robotics and Intelligent Control. Research on AI for surgical assistance with the da Vinci robot at the CARES lab.',
-  },
+  { kicker: 'Wayne State University', org: 'Wayne State Robotics' },
+];
+
+export const education = [
+  { degree: 'M.S. in Robotics & AI', school: 'Wayne State University' },
+  { degree: 'B.S. in Computer Science', school: 'Wayne State University' },
+];
+
+// Talks and pitches. Leave year empty when it is not on record.
+export const talks = [
+  { year: '2024', what: 'Talk', event: 'Michigan DevFest' },
+  { year: '', what: 'Pitch', event: 'Ilitch School Startup Technology Pitch Competition', host: 'Wayne State University' },
 ];
 
 export const leadership = [
