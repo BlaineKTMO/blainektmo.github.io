@@ -11,7 +11,7 @@ export default function About() {
       <SEO
         title="About"
         path="/about"
-        description="Blaine Oania: robotics engineer and senior consultant at Inspire11. M.S. in Robotics & AI and B.S. in Computer Science from Wayne State University."
+        description="Blaine Oania: robotics engineer and senior consultant at Inspire11. B.S. in Computer Science from Wayne State University, M.S. in Robotics & AI expected May 2027. Open to new roles."
       />
 
       <section className="hero g-light">
@@ -31,14 +31,15 @@ export default function About() {
             teleoperation.
           </p>
           <div>
-            <p>I’m a senior consultant at Inspire11.</p>
+            <p>I joined Inspire11 as a senior consultant in November 2026.</p>
             <p>
-              I have an M.S. in Robotics & AI and a B.S. in Computer Science from Wayne State University. I work with
+              I have a B.S. in Computer Science from Wayne State University, and I finish my M.S. in Robotics & AI there
+              in May 2027. I work with
               Wayne State Robotics and with the CARES Lab, where I research AI for surgical assistance on the da Vinci
               robot.
             </p>
             <p>
-              If you’re hiring, building something with robots, or want to compare notes,{' '}
+              I’m open to new roles in robotics and AI. If you’re hiring, building something with robots, or want to compare notes,{' '}
               <Link href="#contact">get in touch</Link>.
             </p>
           </div>
@@ -85,6 +86,7 @@ export default function About() {
                     <span className="t-name">{e.degree}</span>
                     <br />
                     {e.school}
+                    {e.when ? ` · ${e.when}` : null}
                   </td>
                 </tr>
               ))}

@@ -264,11 +264,11 @@ export const projects = [
   {
     slug: 'karina',
     name: 'Karina navigation',
-    context: 'Wayne State Robotics Club',
+    context: 'Wayne State Robotics',
     summary: 'A reactive navigation stack for an autonomous lane-following, obstacle-avoiding robot.',
     tags: ['ROS', 'C++', 'DWA', 'Costmaps'],
     headline: 'Stay in the lane. Avoid the obstacles.',
-    sub: 'A reactive navigation stack for the Wayne State Robotics Club’s Karina robot.',
+    sub: 'A reactive navigation stack for Wayne State Robotics’ Karina robot.',
     stats: ['ROS', 'C++', 'PID and DWA control'],
     cta: { label: 'View the code', href: 'https://github.com/BlaineKTMO/Karina-Navigation' },
     sections: [
@@ -295,7 +295,7 @@ export const projects = [
       },
     ],
     specs: [
-      ['Robot', 'Karina, Wayne State Robotics Club'],
+      ['Robot', 'Karina, Wayne State Robotics'],
       ['Software', 'ROS, costmap_2d, C++'],
       ['Planning', 'Vector Field Histogram, lane following, PID, Dynamic Window Approach'],
       ['Packages', 'composite-costmap, modified-dwa, ros-pid-controller, Karina_sim'],

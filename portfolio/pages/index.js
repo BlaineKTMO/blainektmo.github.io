@@ -25,8 +25,8 @@ export default function Home() {
           <p className="focus">{focus.join(' · ')}</p>
           <p className="lede">
             I’m Blaine Oania, a senior consultant at Inspire11. I build perception and teleoperation for real robots,
-            most recently a Unitree G1 humanoid. M.S. in Robotics & AI from Wayne State; I also work with the CARES Lab
-            and Wayne State Robotics.
+            most recently a Unitree G1 humanoid. I finish my M.S. in Robotics & AI at Wayne State in May 2027, and I work
+            with the CARES Lab and Wayne State Robotics.
           </p>
           <div className="actions">
             <Link href="/projects" className="btn">

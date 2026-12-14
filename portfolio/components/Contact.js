@@ -7,7 +7,7 @@ export default function Contact() {
       <div className="wrap">
         <div className="rule-bar" />
         <h2 id="contact-h" className="h2">
-          Hiring, building, or just curious?
+          Hiring? I’m open to new roles.
           <br />
           <b>Let’s talk.</b>
         </h2>

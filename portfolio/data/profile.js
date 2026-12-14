@@ -15,7 +15,7 @@ export const focus = ['Perception', 'Autonomy', 'Teleoperation'];
 
 // kicker is the small orange line over each name. text is optional.
 export const now = [
-  { kicker: 'Senior Consultant', org: 'Inspire11' },
+  { kicker: 'Senior Consultant · Since Nov 2026', org: 'Inspire11' },
   {
     kicker: 'Wayne State University',
     org: 'CARES Lab',
@@ -25,7 +25,7 @@ export const now = [
 ];
 
 export const education = [
-  { degree: 'M.S. in Robotics & AI', school: 'Wayne State University' },
+  { degree: 'M.S. in Robotics & AI', school: 'Wayne State University', when: 'Expected May 2027' },
   { degree: 'B.S. in Computer Science', school: 'Wayne State University' },
 ];
 
@@ -36,7 +36,7 @@ export const talks = [
 ];
 
 export const leadership = [
-  { role: 'President', org: 'Warrior Robotics, Wayne State' },
+  { role: 'President', org: 'Wayne State Robotics' },
   { role: 'Vice President', org: 'AI/ML Club, Wayne State' },
   { role: 'CTO', org: 'AWS Cloud Club, Wayne State' },
   { role: 'Managing Director', org: 'Rover’s Club, Wayne State' },
