@@ -11,7 +11,7 @@ export default function About() {
       <SEO
         title="About"
         path="/about"
-        description="Blaine Oania: robotics engineer and senior consultant at Inspire 11. M.S. in Robotics & AI and B.S. in Computer Science from Wayne State University."
+        description="Blaine Oania: robotics engineer and senior consultant at Inspire11. M.S. in Robotics & AI and B.S. in Computer Science from Wayne State University."
       />
 
       <section className="hero g-light">
@@ -31,7 +31,7 @@ export default function About() {
             teleoperation.
           </p>
           <div>
-            <p>I’m a senior consultant at Inspire 11.</p>
+            <p>I’m a senior consultant at Inspire11.</p>
             <p>
               I have an M.S. in Robotics & AI and a B.S. in Computer Science from Wayne State University. I work with
               Wayne State Robotics and with the CARES Lab, where I research AI for surgical assistance on the da Vinci

@@ -26,7 +26,7 @@ export const projects = [
       poster: '/media/omnivision/cloud.jpg',
       alt: 'RViz showing a 360° camera frame beside the fused LiDAR point cloud',
     },
-    headline: 'Full surround depth from two sensors.',
+    headline: '360° depth around the robot from two sensors.',
     sub: 'A ROS 2 package that fuses a 360° camera with a 3D LiDAR.',
     stats: ['1 camera', '1 LiDAR', '360° coverage', '20x faster with CUDA'],
     cta: { label: 'View the code', href: 'https://github.com/BlaineKTMO/omnivision' },
@@ -38,9 +38,7 @@ export const projects = [
     },
     figures: [
       { value: '20x', caption: 'Faster processing with CUDA acceleration.' },
-      { value: '32', caption: 'LiDAR layers after median interpolation, up from 16.' },
-      { value: '2', caption: 'Sensors for full surround depth.' },
-      { value: '4', caption: 'Engineering students on the team.' },
+      { value: '32', caption: 'LiDAR rings after upsampling for display, up from 16.' },
     ],
     sections: [
       {
@@ -74,7 +72,7 @@ export const projects = [
             { name: 'Capture', text: 'The Insta360 X4 and Velodyne VLP-16 record together.' },
             { name: 'Stream', text: 'Both feeds stream over the LAN to the GPU machine.' },
             { name: 'Fuse', text: 'OpenCV projection, accelerated with CUDA and CuPy.' },
-            { name: 'Enhance', text: 'Median interpolation raises the LiDAR to 32 layers.' },
+            { name: 'Enhance', text: 'Median interpolation upsamples the LiDAR to 32 rings for display.' },
             { name: 'View', text: 'A Unity skybox puts you in the robot’s seat on a Meta Quest.' },
           ],
         },
@@ -123,7 +121,7 @@ export const projects = [
     headline: 'A humanoid, ready for the stage.',
     sub: 'Teleoperation and a learning pipeline for a Unitree G1, built for a Detroit venture studio.',
     stats: ['Unitree G1', 'VR and browser control', '3 months to the first demo'],
-    figures: [{ value: '3', unit: 'months', caption: 'From kickoff to the first production demo.' }],
+    figures: [{ value: '3', unit: 'months', caption: 'From kickoff to the first live demo.' }],
     sections: [
       {
         id: 'problem',
@@ -135,7 +133,7 @@ export const projects = [
         id: 'built',
         label: 'What we built',
         title: 'Three pieces, one robot.',
-        text: 'Teleoperation runs the robot live today. The learning pipeline lets it pick up manipulation skills.',
+        text: 'Teleoperation runs the robot live today. The learning pipeline trains manipulation skills in simulation and checks them on the robot.',
         figure: {
           type: 'steps',
           steps: [
@@ -149,7 +147,7 @@ export const projects = [
         id: 'result',
         label: 'Result',
         title: 'On stage three months after kickoff.',
-        text: 'The first production demo ran three months after kickoff. The robot is now operable for the studio’s demos and conferences.',
+        text: 'The first live demo ran three months after kickoff. The robot is now operable for the studio’s demos and conferences.',
       },
     ],
     specs: [
@@ -157,7 +155,7 @@ export const projects = [
       ['Control', 'Meta Quest headset, web browser'],
       ['Learning', 'Reinforcement learning in simulation, sim-to-real transfer'],
       ['Client', 'A Detroit venture studio'],
-      ['Timeline', 'Three months to the first production demo'],
+      ['Timeline', 'Three months to the first live demo'],
     ],
   },
   {
@@ -165,7 +163,7 @@ export const projects = [
     name: 'SwarmSense',
     context: 'HackDearborn 3',
     year: '2024',
-    summary: 'Connected robots that pool LiDAR, stereo depth and audio so none of them drives blind.',
+    summary: 'Connected robots that pool LiDAR, stereo depth and audio so each robot can see past what blocks it.',
     tags: ['ROS 2', 'Jetson Nano', 'LiDAR', 'RealSense'],
     headline: 'Robots that share what they sense.',
     sub: 'Multi-modal sensor fusion and distributed control for a swarm of connected vehicles.',
@@ -178,7 +176,7 @@ export const projects = [
       {
         id: 'idea',
         label: 'Idea',
-        title: 'One robot sees the corner. The swarm knows.',
+        title: 'One robot sees the corner. The others hear about it.',
         text: 'The idea comes from natural swarms. Each vehicle shares what it perceives, so the group sees past obstacles that block any single vehicle.',
       },
       {
@@ -199,7 +197,7 @@ export const projects = [
       {
         id: 'event',
         label: 'At the event',
-        title: 'Ported and shipped during the hackathon.',
+        title: 'Ported to ROS 2 during the event.',
         text: 'We moved the software to ROS 2 during the event. When data transfer failed, we found other ways to move it. The models ended up running on a Jetson Nano.',
       },
     ],
@@ -221,13 +219,12 @@ export const projects = [
     name: 'iCare Central',
     context: 'GrizzHacks 7',
     year: '2025',
-    summary: 'A wheelchair steered by eye tracking, with camera-based vitals and a caregiver dashboard.',
+    summary: 'A wheelchair steered by eye tracking, with heart-rate variability estimated from camera and a caregiver dashboard.',
     tags: ['Eye tracking', 'OpenCV', 'C++', 'React'],
     headline: 'A wheelchair you steer with your eyes.',
     sub: 'Eye-tracking navigation and health monitoring, with a dashboard for caregivers.',
     stats: ['Eye tracking', 'Camera heart-rate variability', 'IMU stability monitoring'],
     cta: { label: 'View the code', href: 'https://github.com/BlaineKTMO/icare-central' },
-    figures: [{ value: '7', caption: 'Components in one system, from eye tracking to the caregiver app.' }],
     sections: [
       {
         id: 'why',
@@ -274,10 +271,6 @@ export const projects = [
     sub: 'A reactive navigation stack for the Wayne State Robotics Club’s Karina robot.',
     stats: ['ROS', 'C++', 'PID and DWA control'],
     cta: { label: 'View the code', href: 'https://github.com/BlaineKTMO/Karina-Navigation' },
-    figures: [
-      { value: '2', caption: 'Controllers: PID when a path exists, DWA when it doesn’t.' },
-      { value: '2', caption: 'Stages in the Wayfinder trajectory controller.' },
-    ],
     sections: [
       {
         id: 'design',
@@ -321,7 +314,7 @@ export const projects = [
     summary: 'A custom robot arm that plays tic-tac-toe, with a web game server and ROS 2 in between.',
     tags: ['ROS 2', 'MATLAB', 'Flask', 'Kinematics'],
     headline: 'A robot arm you can’t beat at tic-tac-toe.',
-    sub: 'Board detection, kinematics and a web game server, tied together with ROS 2.',
+    sub: 'A custom arm, its kinematics and a web game server, tied together with ROS 2.',
     stats: ['Flask', 'SQLite', 'ROS 2', 'MATLAB'],
     cta: { label: 'View the code', href: 'https://github.com/BlaineKTMO/web-tic-tac-toe' },
     sections: [
@@ -356,7 +349,7 @@ export const projects = [
     summary: 'Federated learning so teams can train a shared model without pooling their data.',
     tags: ['PyTorch', 'MobileNet', 'Flask', 'Next.js'],
     headline: 'Train a shared model without sharing data.',
-    sub: 'A federated learning platform, shown on fire detection and faulty-component models.',
+    sub: 'A federated learning prototype, shown on fire detection and faulty-component models.',
     stats: ['Federated learning', 'Fire detection', 'Fault analysis'],
     cta: { label: 'View the code', href: 'https://github.com/BlaineKTMO/SpartaHacksX' },
     sections: [

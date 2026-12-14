@@ -15,7 +15,7 @@ export const focus = ['Perception', 'Autonomy', 'Teleoperation'];
 
 // kicker is the small orange line over each name. text is optional.
 export const now = [
-  { kicker: 'Senior Consultant', org: 'Inspire 11' },
+  { kicker: 'Senior Consultant', org: 'Inspire11' },
   {
     kicker: 'Wayne State University',
     org: 'CARES Lab',
@@ -52,12 +52,12 @@ export const hackathons = [
     year: '2023',
     event: 'HackDearborn 1',
     host: 'University of Michigan-Dearborn',
-    project: 'Plan Up.',
+    project: 'Plan Up',
   },
 ];
 
 export const stack = [
-  { group: 'Robotics', items: ['ROS 2', 'ROS Noetic', 'Nav stack', 'RViz', 'Unitree G1', 'MATLAB'] },
+  { group: 'Robotics', items: ['ROS 2', 'ROS Noetic', 'Nav stack', 'RViz', 'MATLAB'] },
   { group: 'Perception and AI', items: ['OpenCV', 'PCL', 'PyTorch', 'CUDA', 'CuPy', 'Edge Impulse'] },
   { group: 'Languages', items: ['C++', 'Python', 'TypeScript', 'C#', 'Java', 'C'] },
   { group: 'Platforms', items: ['Linux', 'Docker', 'Jetson', 'AWS', 'GCP', 'Unity'] },
@@ -68,7 +68,6 @@ export const archive = [
   { name: 'Tagtronics', text: 'Laser-tag RC cars. An international project between Wayne State and HRW.', lang: 'C++', repo: 'tagtronics' },
   { name: 'Multi-map navigation', text: 'Navigating across several maps with ROS Noetic.', lang: 'C++', repo: 'multi-map-navigation' },
   { name: 'RoboClaw for ROS 2', text: 'ROS 2 driver for RoboClaw motor controllers.', lang: 'Python', repo: 'roboclaw-ros2' },
-  { name: 'C++ guide', text: 'A peer-requested guide to learning C++.', lang: 'Guide', repo: 'How-To-Not-Be-Shit-At-CPP' },
   { name: 'Mission client and server', text: 'A REST API that sends goals to a ROS 2 action client.', lang: 'Python', repo: 'mission-client' },
   { name: 'Workshop container', text: 'A Dockerized ROS 2 workspace for club workshops.', lang: 'Docker', repo: 'workshop-container' },
   { name: 'Projects in Python', text: 'Materials for the Projects in Python workshop.', lang: 'Python', repo: 'projects-in-python' },

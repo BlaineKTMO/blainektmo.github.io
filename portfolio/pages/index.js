@@ -16,7 +16,7 @@ export default function Home() {
       <section className="hero g-light">
         <div className="wrap">
           <p className="label">
-            {profile.role} · {profile.location}
+            {profile.role} · Senior consultant at Inspire11 · Detroit
           </p>
           <h1 className="display">
             I build robots
@@ -24,8 +24,9 @@ export default function Home() {
           </h1>
           <p className="focus">{focus.join(' · ')}</p>
           <p className="lede">
-            I’m Blaine Oania: senior consultant at Inspire 11, with an M.S. in Robotics & AI from Wayne State, where I
-            work with Wayne State Robotics and the CARES Lab.
+            I’m Blaine Oania, a senior consultant at Inspire11. I build perception and teleoperation for real robots,
+            most recently a Unitree G1 humanoid. M.S. in Robotics & AI from Wayne State; I also work with the CARES Lab
+            and Wayne State Robotics.
           </p>
           <div className="actions">
             <Link href="/projects" className="btn">
@@ -50,7 +51,7 @@ export default function Home() {
             <div>
               <p className="label">Selected work</p>
               <h2 id="work-h" className="h2">
-                Built, tested, <b>shipped.</b>
+                Robots I’ve built <b>and tested.</b>
               </h2>
             </div>
             <Link href="/projects" className="lnk">

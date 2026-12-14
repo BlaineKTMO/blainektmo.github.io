@@ -44,7 +44,7 @@ export default function Work() {
               <tr>
                 <th scope="col">Project</th>
                 <th scope="col" className="hide-sm">
-                  Language
+                  Stack
                 </th>
               </tr>
             </thead>
