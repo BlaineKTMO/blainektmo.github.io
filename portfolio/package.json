@@ -1,25 +1,15 @@
 {
     "name": "portfolio",
     "version": "1.0.0",
+    "private": true,
     "scripts": {
         "dev": "next dev",
         "build": "next build",
-        "start": "npx serve@latest out",
-        "export": "next export",
-        "deploy": "next build && gh-pages -d out --nojekyll --cname blainektmo.github.io"
+        "start": "npx serve@latest out"
     },
     "dependencies": {
-        "@babel/polyfill": "^7.12.1",
-        "@fullpage/react-fullpage": "^0.1.44",
-        "fullpage.js": "^4.0.29",
-        "my-nextjs-app": "file:",
-        "next": "latest",
-        "portfolio": "file:",
-        "react": "latest",
-        "react-dom": "latest",
-        "typed.js": "^2.1.0"
-    },
-    "devDependencies": {
-        "gh-pages": "^6.1.1"
+        "next": "^14.2.13",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
     }
 }
